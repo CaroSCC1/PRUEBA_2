@@ -1,0 +1,438 @@
+{
+    "metadata": {
+        "geodatabase": "TOCOPILLA_JULIO.gdb",
+        "total_archivos": 85,
+        "tamano_total_mb": 137.93,
+        "geojson_capas": [
+            "TC_A2026M7Z94N324S.geojson",
+            "PC_A2026M7Z94N324S.geojson"
+        ]
+    },
+    "archivos": [
+        {
+            "archivo": "a00000001.freelist",
+            "tamano_kb": 4.34,
+            "extension": ".freelist"
+        },
+        {
+            "archivo": "a00000001.gdbindexes",
+            "tamano_kb": 0.11,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a00000001.gdbtable",
+            "tamano_kb": 0.51,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a00000001.gdbtablx",
+            "tamano_kb": 5.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a00000001.TablesByName.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000002.gdbtable",
+            "tamano_kb": 2.01,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a00000002.gdbtablx",
+            "tamano_kb": 5.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a00000003.gdbindexes",
+            "tamano_kb": 0.04,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a00000003.gdbtable",
+            "tamano_kb": 0.74,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a00000003.gdbtablx",
+            "tamano_kb": 5.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a00000004.CatItemsByPhysicalName.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000004.CatItemsByType.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000004.FDO_UUID.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000004.freelist",
+            "tamano_kb": 52.34,
+            "extension": ".freelist"
+        },
+        {
+            "archivo": "a00000004.gdbindexes",
+            "tamano_kb": 0.3,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a00000004.gdbtable",
+            "tamano_kb": 2780.35,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a00000004.gdbtablx",
+            "tamano_kb": 5.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a00000004.horizon",
+            "tamano_kb": 0.03,
+            "extension": ".horizon"
+        },
+        {
+            "archivo": "a00000004.spx",
+            "tamano_kb": 4.02,
+            "extension": ".spx"
+        },
+        {
+            "archivo": "a00000005.CatItemTypesByName.atx",
+            "tamano_kb": 12.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000005.CatItemTypesByParentTypeID.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000005.CatItemTypesByUUID.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000005.gdbindexes",
+            "tamano_kb": 0.29,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a00000005.gdbtable",
+            "tamano_kb": 2.02,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a00000005.gdbtablx",
+            "tamano_kb": 5.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a00000006.CatRelsByDestinationID.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000006.CatRelsByOriginID.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000006.CatRelsByType.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000006.FDO_UUID.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000006.freelist",
+            "tamano_kb": 4.34,
+            "extension": ".freelist"
+        },
+        {
+            "archivo": "a00000006.gdbindexes",
+            "tamano_kb": 0.31,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a00000006.gdbtable",
+            "tamano_kb": 0.76,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a00000006.gdbtablx",
+            "tamano_kb": 5.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a00000007.CatRelTypesByBackwardLabel.atx",
+            "tamano_kb": 12.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000007.CatRelTypesByDestItemTypeID.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000007.CatRelTypesByForwardLabel.atx",
+            "tamano_kb": 12.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000007.CatRelTypesByName.atx",
+            "tamano_kb": 12.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000007.CatRelTypesByOriginItemTypeID.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000007.CatRelTypesByUUID.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000007.gdbindexes",
+            "tamano_kb": 0.59,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a00000007.gdbtable",
+            "tamano_kb": 3.54,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a00000007.gdbtablx",
+            "tamano_kb": 5.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a0000000a.gdbindexes",
+            "tamano_kb": 0.37,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a0000000a.gdbtable",
+            "tamano_kb": 34.17,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a0000000a.gdbtablx",
+            "tamano_kb": 5.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a0000000a.horizon",
+            "tamano_kb": 0.03,
+            "extension": ".horizon"
+        },
+        {
+            "archivo": "a0000000a.idx_SerSen_ProgTC.codigo_servicio.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a0000000a.idx_SerSen_ProgTC.programa_id.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a0000000a.idx_SerSen_ProgTC.sentido_servicio.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a0000000a.idx_Serv_ProgTC.codigo_servicio.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a0000000a.idx_Serv_ProgTC.programa_id.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a0000000a.spx",
+            "tamano_kb": 4.02,
+            "extension": ".spx"
+        },
+        {
+            "archivo": "a0000000b.gdbindexes",
+            "tamano_kb": 0.22,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a0000000b.gdbtable",
+            "tamano_kb": 16.84,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a0000000b.gdbtablx",
+            "tamano_kb": 5.16,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a0000000b.horizon",
+            "tamano_kb": 0.03,
+            "extension": ".horizon"
+        },
+        {
+            "archivo": "a0000000b.idx_Serv_ProgPC.codigo_servicio.atx",
+            "tamano_kb": 16.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a0000000b.idx_Serv_ProgPC.programa_id.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a0000000b.spx",
+            "tamano_kb": 4.02,
+            "extension": ".spx"
+        },
+        {
+            "archivo": "a0000000d.freelist",
+            "tamano_kb": 4.34,
+            "extension": ".freelist"
+        },
+        {
+            "archivo": "a0000000d.gdbindexes",
+            "tamano_kb": 0.06,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a0000000d.gdbtable",
+            "tamano_kb": 967.57,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a0000000d.gdbtablx",
+            "tamano_kb": 25.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a0000000e.gdbindexes",
+            "tamano_kb": 0.06,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a0000000e.gdbtable",
+            "tamano_kb": 0.59,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a0000000e.gdbtablx",
+            "tamano_kb": 0.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a0000000f.gdbindexes",
+            "tamano_kb": 0.12,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a0000000f.gdbtable",
+            "tamano_kb": 0.69,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a0000000f.gdbtablx",
+            "tamano_kb": 5.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a0000000f.idx_VigenPPU.atx",
+            "tamano_kb": 4.02,
+            "extension": ".atx"
+        },
+        {
+            "archivo": "a00000012.gdbindexes",
+            "tamano_kb": 0.11,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a00000012.gdbtable",
+            "tamano_kb": 115392.57,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a00000012.gdbtablx",
+            "tamano_kb": 1290.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a00000012.horizon",
+            "tamano_kb": 0.03,
+            "extension": ".horizon"
+        },
+        {
+            "archivo": "a00000012.spx",
+            "tamano_kb": 4.02,
+            "extension": ".spx"
+        },
+        {
+            "archivo": "a00000013.gdbindexes",
+            "tamano_kb": 0.11,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a00000013.gdbtable",
+            "tamano_kb": 20023.88,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a00000013.gdbtablx",
+            "tamano_kb": 405.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "a00000013.horizon",
+            "tamano_kb": 0.03,
+            "extension": ".horizon"
+        },
+        {
+            "archivo": "a00000013.spx",
+            "tamano_kb": 4.02,
+            "extension": ".spx"
+        },
+        {
+            "archivo": "a00000015.gdbindexes",
+            "tamano_kb": 0.06,
+            "extension": ".gdbindexes"
+        },
+        {
+            "archivo": "a00000015.gdbtable",
+            "tamano_kb": 2.52,
+            "extension": ".gdbtable"
+        },
+        {
+            "archivo": "a00000015.gdbtablx",
+            "tamano_kb": 5.03,
+            "extension": ".gdbtablx"
+        },
+        {
+            "archivo": "gdb",
+            "tamano_kb": 0.0,
+            "extension": "Sin extensión"
+        },
+        {
+            "archivo": "timestamps",
+            "tamano_kb": 0.39,
+            "extension": "Sin extensión"
+        }
+    ]
+}
